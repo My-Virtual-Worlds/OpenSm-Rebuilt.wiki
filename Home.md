@@ -16,7 +16,7 @@ While the developers of OpenSimulator should be commended on the work they have 
 
 These problems create situations that could potentially put virtual worlds trying to run as a business, or even cause businesses today to run a metaverse platform that is insecure, unscalable, and vulnerable causing the potential for damage to their businsses and networks.
 
-## The GoalFeb
+## The Goal
 
 I learned about second Life in February of 2008 thanks to a suggestion of a really good friend.  At the time, I was working on a text based MMORPG and she thought I might like the idea of a virtual world.  After learning about Second Life, I joined and began spending many hours eacy day learning about the platform, including how each feature worked.  I then learned about OpenSimulator and started comparing how both worked in terms of their features.  
 
@@ -27,7 +27,7 @@ Because this project is not my primary work, I cannot promise that I will have a
 
 My goals for this project are as follows:
 1. Rewrite the source code from the ground up while running the code through industry standard scanning tools to ensure there are no issues relating to security, backdoor vulnerabilities, duplication, etc.
-    a. This will be accomplished using tools like SonarQube to do the scanning.
+    1. This will be accomplished using tools like SonarQube to do the scanning.
 2. Implement each feature (i.e. messaging, groups, teleportation, rendering of textures, meshes, terrain, etc.) in the proper way using current industry standards.
 3. Make the platform as modular as possible so that you can develop your own features and drop them in or remove them without breaking the platform.
 4. Provide a sound set of instructions for setting up and running your platform installation.
